@@ -16,7 +16,7 @@ It is almost impossible for languages like Greek to use a lookup approach for le
 
    In English it goes like this:  
 
-   ``` ```I/You/We/They play, He/She/It plays. ```
+   ``` I/You/We/They play, He/She/It plays. ```
 
    The situation in Greek language is much more complicated:
 

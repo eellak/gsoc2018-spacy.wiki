@@ -1,15 +1,24 @@
 # Models
 
-From spaCy documentation:
+From the spaCy
+[documentation](https://github.com/explosion/spacy-models#model-naming-conventions):
 
-> In general, spaCy expects all model packages to follow the naming convention of `[lang]_[name]`. For spaCy's models, we also chose to divide the name into three components:
+> In general, spaCy expects all model packages to follow the naming
+> convention of `[lang]_[name]`. For spaCy's models, we also chose to
+> divide the name into three components:
 >
-> | TYPE  | Model capabilities (e.g. `core` for general-purpose model with vocabulary, syntax, entities and word vectors, or `depent` for only vocab, syntax and entities). |
-> | ----- | ------------------------------------------------------------ |
-> | GENRE | Type of text the model is trained on, e.g. `web` or `news`.  |
-> | SIZE  | Model size indicator, `sm`, `md` or `lg`.                    |
+> * **type**: Model capabilities (e.g. `core` for general-purpose model
+>   with vocabulary, syntax, entities and word vectors, or `depent` for
+>   only vocab, syntax and entities)
 >
-> For example, `en_core_web_sm` is a small English model trained on written web text (blogs, news, comments), that includes vocabulary, vectors, syntax and entities.
+> * **genre**: Type of text the model is trained on (e.g. `web` for web
+>   text, `news` for news text) 
+>
+> * **size**: Model size indicator (`sm`, `md` or `lg`)
+>
+> For example, `en_core_web_sm` is a small English model trained on
+> written web text (blogs, news, comments), that includes vocabulary,
+> vectors, syntax and entities.
 
 
 
