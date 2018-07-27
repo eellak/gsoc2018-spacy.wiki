@@ -21,7 +21,7 @@ If you are reading this, it is assumed that you have read the wiki page and you 
 
 Let's assume that you want to lemmatize the following sentence:
 
- "Εάν αποσυνδέσεις την Ελλάδα, στο τέλος θα δεις να σου απομένουν μια ελιά, ένα αμπέλι κι ένα καράβι."
+"Όταν η συμφορά συμφέρει, λογάριαζε την για πόρνη."
 
 Normally, you would do something like this:
 
@@ -62,15 +62,15 @@ You just discovered that it didn't find the correct lemma for the verb "λογά
 
   
 
-## Overwrite spaCy tokenizer
+## Overwrite the spaCy tokenizer
 
 Each language modifies the spaCy tokenization procedure by adding tokenizer exceptions. 
 
 The tokenizer exceptions approach is not scalable for languages such as Greek. If you are wondering why, have a look [here](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer#reasons-not-to-use-a-lookup-for-lemmatization), the reasons are pretty much the same.
 
-A new approach, a rule-based tokenization is proposed. The repo owners are currently working on that, but any help is welcome. The steps we are taking are:
+A new approach, rule-based tokenization is proposed. The repo owners are currently working on that, but any help is welcome. The steps we are taking are:
 
-1. Rewrite spaCy tokenizer in pure Python, following the pseudo-code provided [here](https://spacy.io/usage/linguistic-features#tokenization). This is already done, you can find the code [here](https://github.com/eellak/gsoc2018-spacy/blob/dev/spacy/lang/el/tokenizer.py).
+1. Rewrite the spaCy tokenizer in pure Python, following the pseudo-code provided [here](https://spacy.io/usage/linguistic-features#tokenization). This is already done, you can find the code [here](https://github.com/eellak/gsoc2018-spacy/blob/dev/spacy/lang/el/tokenizer.py).
 2. Write regex expressions to catch the following phenomena of Greek language: "εκθλίψεις", "αφαιρέσεις", "αποκοπές". This is an ongoing process.
 3. Transform the tokens that match one of the phenomena mentioned above, to other(s) tokens using transformation rules. This is an ongoing process.
 

@@ -10,9 +10,9 @@ This project is developed for **Google Summer of Code 2018**, under the auspices
 
 We live in the era of data. **Every minute**, 3.8 billion internet users, produce content; more than 120 million emails , 500.000 Facebook comments, 3 million Google searches. If we want to process that amount of data efficiently, we need to process natural language. Open source projects such as spaCy, textblob, or NLTK contribute signifficantly to that direction and thus they need to be reinforced.
 
-This project is about improving the quality of Natural Language Processing of Greek Language. The project goals can be categorized as following: 
+This project is about improving the quality of Natural Language Processing in the Greek language. The project goals can be categorized as following: 
 
-1. Integration of Greek language to spaCy platform.
+1. Integration of Greek language support to the spaCy platform.
 
 2. Production of models for Part-Of-Speech (POS) tagging, Dependency Analysis (DEP) and Named Entities Recognition (NER), with and without vectors.
 
