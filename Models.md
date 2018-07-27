@@ -10,10 +10,8 @@ From the spaCy
 > * **type**: Model capabilities (e.g. `core` for general-purpose model
 >   with vocabulary, syntax, entities and word vectors, or `depent` for
 >   only vocab, syntax and entities)
->
 > * **genre**: Type of text the model is trained on (e.g. `web` for web
 >   text, `news` for news text) 
->
 > * **size**: Model size indicator (`sm`, `md` or `lg`)
 >
 > For example, `en_core_web_sm` is a small English model trained on
