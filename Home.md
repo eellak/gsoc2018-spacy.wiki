@@ -38,18 +38,17 @@ Project visualizations:
 This Wiki currently contains the following pages with extensive documentation on each of the topics:
 
 1. [Home](https://github.com/eellak/gsoc2018-spacy/wiki/Home)
-2. [Branches](https://github.com/eellak/gsoc2018-spacy/wiki/Branches)
-3. [Contribute](https://github.com/eellak/gsoc2018-spacy/wiki/Contribute)
-4. [Part of Speech Tagger](https://github.com/eellak/gsoc2018-spacy/wiki/Part-Of-Speech)
-5. [Lemmatizer](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer)
-6. [Lexical Attributes](https://github.com/eellak/gsoc2018-spacy/wiki/Lexical-Attributes)
-7. [NER](https://github.com/eellak/gsoc2018-spacy/wiki/NER)
-8. [Norm exceptions](https://github.com/eellak/gsoc2018-spacy/wiki/Norm-exceptions)
-9. [Stop words](https://github.com/eellak/gsoc2018-spacy/wiki/Stop-words)
-10. [Greek language models](https://github.com/eellak/gsoc2018-spacy/wiki)
-11. [NLPBuddy](https://github.com/eellak/gsoc2018-spacy/wiki/NLPBuddy)
-12. [Prodigy](https://github.com/eellak/gsoc2018-spacy/wiki/Prodigy)
-13. [DEP](https://github.com/eellak/gsoc2018-spacy/wiki/DEP)
+2. [Repository](https://github.com/eellak/gsoc2018-spacy/wiki/Repository)
+3. [Greek language models](https://github.com/eellak/gsoc2018-spacy/wiki)
+4. [Contribute](https://github.com/eellak/gsoc2018-spacy/wiki/Contribute)
+5. [Part of Speech Tagger](https://github.com/eellak/gsoc2018-spacy/wiki/Part-Of-Speech)
+6. [Lemmatizer](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer)
+7. [Lexical Attributes](https://github.com/eellak/gsoc2018-spacy/wiki/Lexical-Attributes)
+8. [NER](https://github.com/eellak/gsoc2018-spacy/wiki/NER)
+9. [Norm exceptions](https://github.com/eellak/gsoc2018-spacy/wiki/Norm-exceptions)
+10. [Stop words](https://github.com/eellak/gsoc2018-spacy/wiki/Stop-words)
+11. [Prodigy](https://github.com/eellak/gsoc2018-spacy/wiki/Prodigy)
+12. [DEP](https://github.com/eellak/gsoc2018-spacy/wiki/DEP)
 
 
 
