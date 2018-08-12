@@ -2,78 +2,70 @@
 
 
 
-Welcome to the home repository of Greek language integration for spaCy.
+Welcome to the Wiki of the **Google Summer of Code 2018** project [Addition of Greek language to spaCy.io](https://summerofcode.withgoogle.com/projects/#6323820630114304)
 
-This project is developed for **Google Summer of Code 2018**, under the auspices of GFOSS - Open Technologies Alliance.
+This project is developed under the auspices of **GFOSS - Open Technologies Alliance**.
 
-## Problem statement - project goals
+Here you will find extensive and explanatory documentation for everything related to the addition of Greek language to spaCy platform and the Google Summer of Code 2018 Project as a whole, as well as links to project results and instructions on how to use them.
 
-We live in the era of data. **Every minute**, 3.8 billion internet users, produce content; more than 120 million emails , 500.000 Facebook comments, 3 million Google searches. If we want to process that amount of data efficiently, we need to process natural language. Open source projects such as spaCy, textblob, or NLTK contribute signifficantly to that direction and thus they need to be reinforced.
+Before reading the docs, it is highly suggested to have a look at the following links in order to understand what the whole project is about and its' current status:
 
-This project is about improving the quality of Natural Language Processing in the Greek language. The project goals can be categorized as following: 
+1. Project [README](https://github.com/eellak/gsoc2018-spacy/dev/README.md) file.
+2. Project [evaluation page](https://nlpbuddy.io/gsoc).
 
-1. Integration of Greek language support to the spaCy platform.
-
-2. Production of models for Part-Of-Speech (POS) tagging, Dependency Analysis (DEP) and Named Entities Recognition (NER), with and without vectors.
-
-3. A live website (demo) in which people can analyze their own Greek text. Ideally, the analyzer will be able to do successfully the following:
-
-   1. Split text into tokens.
-   2. Lemmatize each token.
-   3. Find POS tag for each token.
-   4. Find dependencies between tokens.
-   5. Extract (if any), the following Named Entitiies: ORG, PRODUCT, GPE, LOC, EVENT, PERSON.
-   6. Classify the text among the following categories: Sports, Science, World News, Greek News, Environment, Politics, Art, Health, Science.
-   7. Summarize text.
-   8. Extract text topics.
-
-   
-
-## Results
-
-We consider the project as successful because we have achieved the majority of the goals mentioned above  with great success :)
-
-### Integration of Greek language to spaCy
-
-When we started the project, spaCy didn't support Greek language. Just 2 days before our pull request, a Greek company opened a pull request for a first version of Greek language to spaCy. That was a surprise for us, but we quickly discovered that our efforts where complementary. They have mostly worked on tokenizer while we have focused our efforts on a rule-based lemmatization approach, norm-exceptions collection, reliable stop-word list construction, etc. 
-
-We opened a pull request, that was merged with really motivating comments and ...voila; first project goal successful! :trophy:
-
-You can see the pull request [here](https://github.com/explosion/spaCy/pull/2558).
-
-### Features and models
-
-We have produced 2 models for the Greek language; el_core_web_sm, el_core_web_lg. A wiki page for models will be released soon. The features that models support are the following:
-
-1. Part of Speech tagging. 
-
-   ![](pos1.png)
-
-2. Dependency Analysis.
-
-   
-
-   ![](pos2.png)
-
-3. Named Entities Extraction.
-
-   ![](ner1.png)
-
-![](ner2.png)
+Project results demonstration: https://nlpbuddy.io
 
 
 
-### Demo
-
-Soon to be released :)
+Project visualizations:
 
 
 
-## Links to guide you through the project
+![](http://www.nlpbuddy.io/static/img/gsoc-images/ner1.png)
+
+![](http://www.nlpbuddy.io/static/img/gsoc-images/pos1.png)
+
+
+
+![](http://www.nlpbuddy.io/static/img/gsoc-images/pos2.png)
+
+![](http://www.nlpbuddy.io/static/img/gsoc-images/ner2.png)
+
+
+
+## Wiki pages list
+
+This Wiki currently contains the following pages with extensive documentation on each of the topics:
+
+1. [Home](https://github.com/eellak/gsoc2018-spacy/wiki/Home)
+2. [Branches](https://github.com/eellak/gsoc2018-spacy/wiki/Branches)
+3. [Contribute](https://github.com/eellak/gsoc2018-spacy/wiki/Contribute)
+4. [Part of Speech Tagger](https://github.com/eellak/gsoc2018-spacy/wiki/Part-Of-Speech)
+5. [Lemmatizer](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer)
+6. [Lexical Attributes](https://github.com/eellak/gsoc2018-spacy/wiki/Lexical-Attributes)
+7. [NER](https://github.com/eellak/gsoc2018-spacy/wiki/NER)
+8. [Norm exceptions](https://github.com/eellak/gsoc2018-spacy/wiki/Norm-exceptions)
+9. [Stop words](https://github.com/eellak/gsoc2018-spacy/wiki/Stop-words)
+10. [Greek language models](https://github.com/eellak/gsoc2018-spacy/wiki)
+11. [NLPBuddy](https://github.com/eellak/gsoc2018-spacy/wiki/NLPBuddy)
+12. [Prodigy](https://github.com/eellak/gsoc2018-spacy/wiki/Prodigy)
+13. [DEP](https://github.com/eellak/gsoc2018-spacy/wiki/DEP)
+
+
+
+## Wiki external links
+
+For this project, there is a daily basis **timeline** that keeps track of all the progress done for Google Summer of Code 2018. You can view the timeline [here](https://github.com/eellak/gsoc2018-spacy/projects/1).
+
+There is also a **report page** for the final evaluation for Google Summer of Code 2018. You can view the report page [here](https://nlpbuddy.io/gsoc).
+
+
+
+*Important note*: Don't miss the chance to learn about the NLPBuddy, a side result of the Google Summer of Code 2018 Project. Read the relevant [Wiki page](https://github.com/eellak/gsoc2018-spacy/wiki/NLPBuddy). Repo: [here](https://github.com/eellak/nlpbuddy). Project wiki: [here](https://github.com/eellak/nlpbuddy/wiki).
+
+
 
 ## People
-
-
 
 Behind every project, there are people struggling to make it work :)
 
