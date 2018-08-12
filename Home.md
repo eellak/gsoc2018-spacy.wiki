@@ -10,7 +10,7 @@ Here you will find extensive and explanatory documentation for everything relate
 
 Before reading the docs, it is highly suggested to have a look at the following links in order to understand what the whole project is about and its' current status:
 
-1. Project [README](https://github.com/eellak/gsoc2018-spacy/dev/README.md) file.
+1. Project [README](https://github.com/eellak/gsoc2018-spacy/blob/dev/README.md) file.
 2. Project [evaluation page](https://nlpbuddy.io/gsoc).
 
 Project results demonstration: https://nlpbuddy.io
