@@ -1,7 +1,6 @@
 # Models
 
-From the spaCy
-[documentation](https://github.com/explosion/spacy-models#model-naming-conventions):
+From the spaCy [documentation](https://github.com/explosion/spacy-models#model-naming-conventions):
 
 > In general, spaCy expects all model packages to follow the naming
 > convention of `[lang]_[name]`. For spaCy's models, we also chose to
@@ -17,6 +16,12 @@ From the spaCy
 > For example, `en_core_web_sm` is a small English model trained on
 > written web text (blogs, news, comments), that includes vocabulary,
 > vectors, syntax and entities.
+
+
+
+
+
+The Greek models were trained on data from [here]() for POS/DEP Tagger and data that we procuded for ourselves and can be found [here](https://github.com/eellak/gsoc2018-spacy/blob/dev/spacy/lang/el/training/datasets/annotated_data/ner.jsonl) for NER (check [Prodigy Wiki](https://github.com/eellak/gsoc2018-spacy/wiki/Prodigy) for more info).
 
 
 
@@ -143,3 +148,8 @@ Following the name conventions mentioned above, two models have been trained for
   0.46625177182352695	
 
   As we expected, the first two sentences that are semantically close have high similarity score. Contrary to this, the first and the last sentence that talk about different topics have lower similarity score.
+
+
+
+For a  lot more submodules that are derived from the models usage check [here](https://github.com/eellak/gsoc2018-spacy/tree/dev/spacy/lang/el/res/modules).
+
