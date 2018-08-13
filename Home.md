@@ -49,6 +49,7 @@ This Wiki currently contains the following pages with extensive documentation on
 10. [Stop words](https://github.com/eellak/gsoc2018-spacy/wiki/Stop-words)
 11. [Prodigy](https://github.com/eellak/gsoc2018-spacy/wiki/Prodigy)
 12. [DEP](https://github.com/eellak/gsoc2018-spacy/wiki/DEP)
+13. [Pull Requests](#Pull-Requests)
 
 
 
