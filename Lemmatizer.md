@@ -75,3 +75,19 @@ A rule based approach for lemmatization was introduced in the English language m
 3. Write rules for each POS tag that transform the suffixes of a token in a way that the token becomes lemma. If you didn't understand what I just said don't worry, I will explain it further. Lemmatization using rules in spaCy does the following; given a token, it finds its POS tag and it tries to replace a suffix of the word with another suffix in order to convert it to a lemma of the same POS tag. So the idea here is to notice the patterns (for example lemma adjectives in Greek word often end to "-δης", e.g. "πνευματώδης" while adjectives that are not lemmas often end to "-δεις", e.g "πνευματώδεις") and write appropriate mappings between the suffixes (for example we could create for adjectives a rule that maps "-δεις" to the lemma suffix "-δης"). Lemmatization rules for the Greek language can be found [here](https://github.com/eellak/gsoc2018-spacy/blob/dev/spacy/lang/el/lemmatizer/_lemma_rules.py). 
 
 Exceptions and rules define completely the rule based lemmatization procedure which is more scalable, more memory efficient and less painful than the traditional lookup approach for lemmatization.
+
+
+
+## Latest update
+
+
+
+We have overwritten spaCy's default Lemmatizer. Actually, we kept the same logic with the default lemmatizer but we write our own in order to optimize it for Greek language.
+
+
+
+The most important change is that when it takes a word as input, it first checks whether it is already a lemma and only if not it begins the transformation rules.
+
+
+
+See the related file [here](https://github.com/giannisdaras/spaCy/blob/master/spacy/lang/el/lemmatizer/lemmatizer.py) and the pull request [here](https://github.com/explosion/spaCy/pull/2658).
