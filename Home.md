@@ -39,7 +39,7 @@ This Wiki currently contains the following pages with extensive documentation on
 
 1. [Home](https://github.com/eellak/gsoc2018-spacy/wiki/Home)
 2. [Repository](https://github.com/eellak/gsoc2018-spacy/wiki/Repository)
-3. [Greek language models](https://github.com/eellak/gsoc2018-spacy/wiki)
+3. [Greek language models](https://github.com/eellak/gsoc2018-spacy/wiki/Models)
 4. [Contribute](https://github.com/eellak/gsoc2018-spacy/wiki/Contribute)
 5. [Part of Speech Tagger](https://github.com/eellak/gsoc2018-spacy/wiki/Part-Of-Speech)
 6. [Lemmatizer](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer)
