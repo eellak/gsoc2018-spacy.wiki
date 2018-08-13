@@ -13,14 +13,13 @@ language support for spaCy:
 
 1. Add more rules to lemmatizer (difficulty: *easy*)
 2. Overwrite the spaCy tokenizer (difficulty: *hard*)
-3. Add noun chunks (difficulty: *medium*)
-4. Improve models accuracy  (difficulty: *medium*)
+3. Improve models accuracy  (difficulty: *medium*)
+4. Demo improvements (difficulty: medium)
 
 ## Add more rules to lemmatizer
 
 First, it is highly recommended to have a look
-[here](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer) in
-order to understand the lemmatization approach used in Greek language.
+[here](https://github.com/eellak/gsoc2018-spacy/wiki/Lemmatizer) in order to understand the lemmatization approach used in Greek language.
 
 If you are reading this, it is assumed that you have read the wiki
 page and you are comfortable enough with the approach followed.
@@ -111,11 +110,21 @@ are taking are:
    above, to other(s) tokens using transformation rules. This is an
    ongoing process. 
 
-## Add noun chunks
 
-Instructions coming soon.
 
 ## Improve models accuracy
 
-Instructions coming soon.
+Greek models support DEP, POS and NER tagger.
+
+POS/DEP tagger are trained on the Greek UD Treebank [dataset](https://github.com/UniversalDependencies/UD_Greek-GDT) and thus there are no instructions for futher training from our side.
+
+For detailed instructions on how to train NER tagger you should have a look in the Prodigy Wiki [page](https://github.com/eellak/gsoc2018-spacy/wiki/Prodigy).
+
+
+
+## Demo improvements
+
+Our Demo is [NLPbuddy](https://nlpbuddy.io).
+
+For Demo improvements, check NLPBuddy Contribute Wiki [page](https://github.com/eellak/nlpbuddy/wiki/Contribute).
 
